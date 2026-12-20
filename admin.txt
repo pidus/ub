@@ -30,6 +30,7 @@ auto.hindustantimes.com##.lead-image-offer-wrapper
 auto.hindustantimes.com##.topGadgetsWrapper
 banglahunt.com##.app-install-btn
 banglahunt.com##.float-social-wrapper
+banglahunt.com###bh-sticky-sub
 bangla.aajtak.in##.amp-top-ad
 bangla.aajtak.in##.stickyFooter
 bangla.aajtak.in##.story__top__ad
@@ -93,6 +94,7 @@ indiahood.in##.googlePrefStickyMob
 indiahood.in##.whatsapp-card
 indiahood.in##[href="http://indiahood.page.link/ihads"]
 indianexpress.com##.budget-band
+indianexpress.com##.embed-youtube
 indianexpress.com##.ie-amp-ad-carousel
 indianexpress.com##[href^="http://www.indianexpress.com/subscribe/all-access/"]
 inscript.me##.article-ad-slot
@@ -336,6 +338,7 @@ www.xvv1deos.com##.premium-results-line
 www.xvv1deos.com##.remove-ads
 www.xvv1deos.com##.thumb-nat-exo-ad
 www.xvv1deos.com##.video-ad
+www.zdnet.com##.is-injected.wp-block-ziff-davis-exco-video
 www.zdnet.com##.exco-video-player
 www.99acres.com###smartAppBanner__container
 www.99acres.com##.chatBot__chatBotBox
