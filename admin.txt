@@ -63,6 +63,8 @@ bengali.news18.com##.social_share_sec
 bengali.news18.com##.sponsorsBannerContainer
 bengali.news18.com##.taboola_home
 bengali.timesnownews.com##.amp_dfp
+blog.bssei.in##.floating_links
+blog.bssei.in##.floating-whatsapp
 buy.realme.com##.btn-open-app
 buy.realme.com##.toApp-header
 celebjihad.com##.lazy
