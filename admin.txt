@@ -12,6 +12,7 @@
 ! MEGA 50 GB file download (Firefox)
 ! mega.nz##+js(trusted-set, MemoryIO.fileSizeLimit, 53687091200)
 
+! Network filters:
 ||e.tv9hindi.com/bn/tv9bangla/elections/sponsor-banner$subdocument
 ||images.moneycontrol.com/images/common/header/*.svg$image
 ||myflixerx.to/assets/_bnx/mangafire_7xx.gif$image
@@ -20,6 +21,7 @@
 ||www.anandabazar.com/subscription-assets/js/paywall.js$script,~third-party
 ||www.tiktok.com/embed/*/$subdocument
 
+! Cosmetic filters:
 afiyukent.one###wba
 amateurphotographer.com##.ad
 amp.scmp.com##.promotion-cta
