@@ -4,7 +4,7 @@
 ! Expires: 1 day
 ! License: MIT
 ! Homepage: https://github.com/pidus/ub
-! URL: https://github.com/pidus/ub/raw/master/admin.txt
+! URL: https://raw.githubusercontent.com/pidus/ub/refs/heads/main/admin.txt
 
 ! Block Sign-in with Google 
 ! ||accounts.google.com/gsi/iframe/select?client_id=*.apps.googleusercontent.com
