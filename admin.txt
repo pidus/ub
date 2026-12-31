@@ -1,6 +1,6 @@
 [uBlock Origin]
 ! Title: ⚡ Misc. uBO Filters ⚡
-! Description: Miscellaneous filters for uBlock Origin. Alphabetical, without comments. Maintained by Pidus Redlah.
+! Description: Miscellaneous cosmetic filters for uBlock Origin. Alphabetical, without comments. Maintained by Pidus Redlah.
 ! Expires: 1 day
 ! License: MIT
 ! Homepage: https://github.com/pidus/ub
