@@ -111,6 +111,7 @@ janaushadhi.gov.in##.jana_social_icons
 janaushadhistore.online###dvaarik-widget
 kolkata24x7.in##.code-block
 linuxblog.io##.hayden-after-paragraph
+m.economictimes.com##.ad-text
 m.economictimes.com##.ctnAd
 m.economictimes.com###et_benefits
 m.economictimes.com##.taboolaAd
