@@ -1,6 +1,6 @@
 [uBlock Origin]
-! Title: ⚡ Personal uBO Filters ⚡
-! Description: Personal filters for uBlock Origin. Alphabetical, without comments. Maintained by Pidus Redlah.
+! Title: ⚡ Misc. uBO Filters ⚡
+! Description: Miscellaneous filters for uBlock Origin. Alphabetical, without comments. Maintained by Pidus Redlah.
 ! Expires: 1 day
 ! License: MIT
 ! Homepage: https://github.com/pidus/ub
@@ -28,6 +28,7 @@ amp.scroll.in##.amp-info-block-wrapper
 auto.hindustantimes.com##.ampAds
 auto.hindustantimes.com##.lead-image-offer-wrapper
 auto.hindustantimes.com##.topGadgetsWrapper
+banglahunt.com###bh-install-btn
 banglahunt.com##.app-install-btn
 banglahunt.com##.float-social-wrapper
 banglahunt.com###bh-sticky-sub
@@ -88,6 +89,7 @@ fortune.com##.trinity-player
 fortune.com###related-video
 govtjobsalert.in###wpn-bell
 imgur.com##.BottomRecirc
+indiahood.in###bh-install-btn
 indiahood.in###share
 indiahood.in##.ekc-close
 indiahood.in##.ffc_inline_form
@@ -264,6 +266,7 @@ www.livemint.com##.subscribeNow
 www.livemint.com###btmMenuDiv
 www.magicbricks.com###getapp-banner
 www.moneycontrol.com##.ads-320-250
+www.moneycontrol.com##.banner
 www.moneycontrol.com##.btm_img_1
 www.moneycontrol.com##.btm_img_2
 www.moneycontrol.com##.css_instant_loan
